@@ -1,0 +1,45 @@
+{
+  "name": "overielts",
+  "productName": "OverIELTS",
+  "version": "1.0.0",
+  "description": "IELTS Reading, Listening and Writing habit tracker with coach Zokir",
+  "main": "main.js",
+  "author": "Zayd Pulatov",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "icons": "electron scripts/make-icons.js",
+    "dist": "electron-builder --win portable && node scripts/copy-exe.js"
+  },
+  "dependencies": {
+    "@fontsource/bricolage-grotesque": "5.1.0",
+    "@fontsource/jetbrains-mono": "5.1.1",
+    "@fontsource/nunito": "5.1.0"
+  },
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.overielts.app",
+    "productName": "OverIELTS",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "app/**",
+      "assets/**",
+      "node_modules/@fontsource/**"
+    ],
+    "win": {
+      "target": "portable",
+      "icon": "assets/icon.ico"
+    },
+    "portable": {
+      "artifactName": "OverIELTS.exe"
+    }
+  }
+}
