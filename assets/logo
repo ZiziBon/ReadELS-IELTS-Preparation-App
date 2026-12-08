@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#76995F"/>
+      <stop offset="1" stop-color="#3E5A32"/>
+    </linearGradient>
+    <linearGradient id="pageL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFF9EC"/>
+      <stop offset="1" stop-color="#F3E8D2"/>
+    </linearGradient>
+    <linearGradient id="pageR" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#FFF9EC"/>
+      <stop offset="1" stop-color="#EADCC0"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="url(#bg)"/>
+  <rect x="8" y="8" width="240" height="120" rx="58" fill="#FFFFFF" opacity=".06"/>
+  <!-- IELTS wordmark -->
+  <text x="128" y="88" text-anchor="middle" font-family="'Arial Black','Segoe UI Black',Arial,sans-serif" font-weight="900" font-size="50" letter-spacing="3" fill="#FFF6E2">IELTS</text>
+  <rect x="78" y="100" width="100" height="7" rx="3.5" fill="#E9B949"/>
+  <!-- open book -->
+  <path d="M34 132 C 66 118, 100 120, 125 138 L125 222 C 100 206, 66 204, 34 214 Z" fill="url(#pageL)"/>
+  <path d="M222 132 C 190 118, 156 120, 131 138 L131 222 C 156 206, 190 204, 222 214 Z" fill="url(#pageR)"/>
+  <path d="M125 138 L131 138 L131 222 L125 222 Z" fill="#D9C8A6"/>
+  <!-- text lines on the left page -->
+  <path d="M52 153 C72 146 92 147 110 155 M52 171 C72 164 92 165 110 173 M52 189 C72 182 92 183 110 191" stroke="#9DB389" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <!-- a correct answer on the right page -->
+  <path d="M152 170 L168 186 L200 150" stroke="#E2A93B" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
